@@ -1,3 +1,9 @@
+![Python](https://img.shields.io/badge/python-3.12-blue)
+![Platform](https://img.shields.io/badge/platform-desktop%20%7C%20mobile--ready-green)
+![Status](https://img.shields.io/badge/status-MVP%20Launch-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Contributions](https://img.shields.io/badge/contributions-welcome-orange)
+
 # Learning Platform
 
 A modular, role-based learning platform designed for instructor-led learning paths, interactive educational content, and clear progress tracking. The platform prioritizes flexibility in teaching style, learner engagement, and administrative oversight.
